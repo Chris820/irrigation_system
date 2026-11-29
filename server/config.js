@@ -34,7 +34,7 @@ const config = {
   // Sprinkler zones, on this Pi.
   // The relay board is active-low: a low pin opens the solenoid, a high pin closes it.
   zones: [
-    { id: 'garden', name: 'Gardens', icon: 'garden', pin: 13, activeLow: true },
+    { id: 'garden', name: 'Gardens', icon: 'garden', pin: 11, activeLow: true },
     { id: 'lawn', name: 'Lawns', icon: 'lawn', pin: 7, activeLow: true },
   ],
 
@@ -43,7 +43,7 @@ const config = {
     {
       id: 'tank1',
       name: 'Tank 1',
-      full: 270,
+      full: 280,
       empty: 1800,
       // Ultrasonic sensor on this Pi
       sensor: { host: 'local', trigger: 16, echo: 18 },
@@ -51,7 +51,7 @@ const config = {
     {
       id: 'tank2',
       name: 'Tank 2',
-      full: 340,
+      full: 358,
       empty: 1800,
       // Ultrasonic sensor on the other Pi, read over the network.
       // Pins 3 and 5 are also I2C, so I2C must stay disabled on that Pi.
